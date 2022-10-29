@@ -11,4 +11,4 @@
 ![](https://github.com/tyler23456/Procedural-Planets-W-Pseudo-Random-Generation-Button/blob/master/Planet%20Screenshots/Game8.png)
 
 * The following video link showcases the project:
-* [https://www.youtube.com/watch?v=7mSSj7_7XU4](https://www.youtube.com/watch?v=7mSSj7_7XU4)
+* [https://www.youtube.com/watch?v=yRNSG_7osgw](https://www.youtube.com/watch?v=yRNSG_7osgw)
