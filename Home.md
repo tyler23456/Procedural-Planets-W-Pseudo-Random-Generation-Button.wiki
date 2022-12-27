@@ -1,7 +1,7 @@
 ## Video Demonstration of the Project
 * [https://www.youtube.com/watch?v=yRNSG_7osgw](https://www.youtube.com/watch?v=yRNSG_7osgw)
 
-# Procedural Planet W Pseudo Random Generation Button
+## Procedural Planet W Pseudo Random Generation Button
 
 ![](https://github.com/tyler23456/Procedural-Planets-W-Pseudo-Random-Generation-Button/blob/master/Planet%20Screenshots/Game6.png)
 
